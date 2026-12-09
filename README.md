@@ -20,8 +20,6 @@ $${\color{#5e4161}\text{kuro}}$$
 <a href="https://github.com/leafdere/">𓁹 𓁹</a> </p>
 $${\color{#5e4161}\text{nufuli}}$$
 <a href="https://github.com/nightdayswish/">𒅌</a> </p>
-$${\color{#5e4161}\text{kami}}$$
-<a href="https://github.com/winterabyssal/">⏻</a> </p>
 $${\color{#5e4161}\text{osity}}$$
 <a href="https://github.com/gereosityscrapes/">☣︎</a> </p>
 $${\color{#5e4161}\text{four}}$$
